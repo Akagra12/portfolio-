@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".45" cy=".2" r=".96"><stop stop-color="#73b146"/><stop offset="1" stop-color="#0b4635"/></radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path stroke="#fff" stroke-opacity=".12" d="M26 0H0V26"/></pattern>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#fff" opacity=".24"/></pattern>
+
+  </defs>
+  <path fill="url(#bg)" d="M0 0H600V310H0z"/>
+  <rect width="600" height="310" fill="url(#dots)"/><path d="M158 85V55h30m224 0h30v30M158 225v30h30m224 0h30v-30" stroke="#d1f7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(300 155) rotate(42)" stroke="#e0ffc1" stroke-width="2"><path d="M0-109Q106 16 0 97Q-106 16 0-109Z" fill="#bfff76" fill-opacity=".36"/><path d="M0 125v-220"/><path d="M0 81l22.89-32M0 81l-22.89-32" opacity=".7"/><path d="M0 64l31.81-32M0 64l-31.81-32" opacity=".7"/><path d="M0 47l38.89-32M0 47l-38.89-32" opacity=".7"/><path d="M0 30l43.43-32M0 30l-43.43-32" opacity=".7"/><path d="M0 13l45.00-32M0 13l-45.00-32" opacity=".7"/><path d="M0 -4l43.43-32M0 -4l-43.43-32" opacity=".7"/><path d="M0 -21l38.89-32M0 -21l-38.89-32" opacity=".7"/><path d="M0 -38l31.81-32M0 -38l-31.81-32" opacity=".7"/><path d="M0 -55l22.89-32M0 -55l-22.89-32" opacity=".7"/></g>
+</svg>

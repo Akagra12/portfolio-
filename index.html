@@ -1,304 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akagra Gangwar — Software Developer | Backend & Applied AI</title>
-    <meta name="description" content="Akagra Gangwar — Computer Science (AI & ML) student at Bennett University. Building scalable backend architectures, RESTful systems, and applied AI pipelines.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akagra Gangwar — Machine Learning &amp; Software Development</title>
+  <meta name="description" content="Akagra Gangwar, Machine Learning Intern at Yoga Flow Private Limited and computer science student at Bennett University. Computer vision, applied AI and full-stack projects.">
+  <meta property="og:title" content="Akagra Gangwar — Machine Learning &amp; Software Development">
+  <meta property="og:description" content="Akagra Gangwar, Machine Learning Intern at Yoga Flow Private Limited and computer science student at Bennett University. Computer vision, applied AI and full-stack projects.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://portfolio-sable-five-eto92wklxf.vercel.app/">
+  <meta property="og:url" content="https://portfolio-sable-five-eto92wklxf.vercel.app/">
+  <meta property="og:image" content="https://portfolio-sable-five-eto92wklxf.vercel.app/assets/portfolio.png">
+  <meta property="og:image:alt" content="Akagra Gangwar — Machine learning and software development">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="sculpture.js" defer></script>
 </head>
-<body>
-    <div class="cursor-glow" id="cursorGlow"></div>
-    <canvas id="particleCanvas"></canvas>
-
-    <!-- Navigation (Recruiter Friendly) -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-center">
-            <a href="index.html" class="nav-logo-box">akagra<span class="logo-dot">.</span>dev</a>
-            <a href="index.html" class="nav-home active" aria-label="Home">⌂</a>
-            <a href="projects.html" class="nav-link">PROJECTS</a>
-            <a href="skills.html" class="nav-link">SKILLS</a>
-            <a href="credentials.html" class="nav-link">CREDENTIALS</a>
-            <a href="about.html" class="nav-link">ABOUT</a>
-            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-resume-btn">RESUME <span class="nav-resume-arrow">↓</span></a>
-        </div>
-        <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
-    </nav>
-    <div class="mobile-menu" id="mobileMenu">
-        <a href="index.html" class="mobile-link">HOME</a>
-        <a href="projects.html" class="mobile-link">PROJECTS</a>
-        <a href="skills.html" class="mobile-link">SKILLS</a>
-        <a href="credentials.html" class="mobile-link">CREDENTIALS</a>
-        <a href="about.html" class="mobile-link">ABOUT</a>
-        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-resume-link">RESUME (PDF) ↓</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="#top" aria-label="Akagra Gangwar home"><svg class="monogram" viewBox="0 0 65 36" aria-hidden="true"><path fill="currentColor" d="M0 33 14 3h8l13.5 30h-9.2l-8.5-20.1L9.2 33ZM53 12.5A10 10 0 1 0 53.6 25v-3h-9v-6.2H61v12c-3.4 3.8-8.2 6.2-15 6.2a16 16 0 1 1 0-32c6.3 0 11 2.6 14.2 6.7Z"/><circle cx="17.8" cy="29.2" r="4" fill="var(--accent)"/></svg></a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#top" aria-current="page">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="credentials.html">Credentials</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-button theme" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+        <a class="button resume" href="resume.pdf" download="Akagra-Gangwar-Resume.pdf">Resume <svg class="icon i-download" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+        <button class="icon-button menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><svg class="icon i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="icon i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      </div>
     </div>
-
-    <!-- Hero Section (Redesigned with Reference Image 2 Inspiration) -->
-    <section class="hero" id="hero">
-        <div class="hero-container">
-            <!-- Left Column: Content & Actions -->
-            <div class="hero-left">
-                <div class="hero-badge" data-animate="fade-up" data-delay="0">
-                    <span class="badge-dot"></span>
-                    <span class="badge-text">✨ Open to SDE & Backend Internships</span>
-                </div>
-
-                <h1 class="hero-main-title" data-animate="fade-up" data-delay="1">
-                    Software<br><span class="hero-gradient-text">Developer</span>
-                </h1>
-
-                <div class="hero-type-wrap" data-animate="fade-up" data-delay="2">
-                    <span class="hero-type-text" id="heroTypewriter">Full Stack & AI/ML Developer</span><span class="type-cursor">|</span>
-                </div>
-
-                <p class="hero-pitch" data-animate="fade-up" data-delay="3">
-                    B.Tech CSE (AI &amp; ML) undergraduate at Bennett University (CGPA: 8.39/10). Specializing in backend systems architecture, RESTful microservices, and high-efficiency on-device AI pipelines.
-                </p>
-
-                <div class="hero-tech-pills" data-animate="fade-up" data-delay="4">
-                    <span class="tech-pill">Java</span>
-                    <span class="tech-pill">Python</span>
-                    <span class="tech-pill">Node.js</span>
-                    <span class="tech-pill">Express</span>
-                    <span class="tech-pill">React</span>
-                    <span class="tech-pill">MongoDB</span>
-                    <span class="tech-pill">OpenCV</span>
-                </div>
-
-                <div class="hero-actions" data-animate="fade-up" data-delay="5">
-                    <a href="projects.html" class="hero-btn-primary">
-                        <span>Projects</span>
-                        <span class="btn-arrow">↗</span>
-                    </a>
-                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="hero-btn-secondary">
-                        <span>Resume</span>
-                        <span class="btn-arrow">↓</span>
-                    </a>
-                    <a href="#contact" class="hero-btn-glass">
-                        <span>Contact</span>
-                        <span>✉</span>
-                    </a>
-                </div>
-
-                <div class="hero-social-row" data-animate="fade-up" data-delay="6">
-                    <a href="https://github.com/Akagra12" target="_blank" rel="noopener noreferrer" class="social-glass-btn" aria-label="GitHub">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                    </a>
-                    <a href="https://linkedin.com/in/akagra-gangwar-0a6770281" target="_blank" rel="noopener noreferrer" class="social-glass-btn" aria-label="LinkedIn">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                    </a>
-                    <a href="https://leetcode.com/u/Akagra1/" target="_blank" rel="noopener noreferrer" class="social-glass-btn" aria-label="LeetCode">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                    </a>
-                    <a href="mailto:akagraace@gmail.com" class="social-glass-btn" aria-label="Email">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Right Column: Interactive Developer Telemetry Card -->
-            <div class="hero-right" data-animate="fade-up" data-delay="3">
-                <div class="hero-console-card">
-                    <div class="console-header">
-                        <div class="console-dots">
-                            <span class="console-dot dot-red"></span>
-                            <span class="console-dot dot-yellow"></span>
-                            <span class="console-dot dot-green"></span>
-                        </div>
-                        <span class="console-title">akagra@node-server: ~</span>
-                    </div>
-
-                    <div class="console-avatar-row">
-                        <img src="profile.jpg" alt="Akagra Gangwar" class="console-avatar">
-                        <div class="console-profile-info">
-                            <h4>Akagra Gangwar</h4>
-                            <p>B.Tech CSE (AI &amp; ML) · Bennett University</p>
-                        </div>
-                    </div>
-
-                    <div class="console-metrics-grid">
-                        <div class="console-metric-item">
-                            <span class="metric-label">Academic CGPA</span>
-                            <span class="metric-value">8.39 / 10.0</span>
-                        </div>
-                        <div class="console-metric-item">
-                            <span class="metric-label">Graduation</span>
-                            <span class="metric-value">Class of 2027</span>
-                        </div>
-                        <div class="console-metric-item">
-                            <span class="metric-label">ScreenGuard CV</span>
-                            <span class="metric-value">94.97% Acc · &lt;5ms</span>
-                        </div>
-                        <div class="console-metric-item">
-                            <span class="metric-label">Target Roles</span>
-                            <span class="metric-value">SDE / Backend</span>
-                        </div>
-                    </div>
-
-                    <div class="console-flagship-box">
-                        <span class="flagship-highlight">$ system.flagships:</span><br>
-                        • <strong>ScreenGuard AI:</strong> On-device spoof detection (2D FFT, LBP, SVM+GBM+RF, 2.84MB)<br>
-                        • <strong>MeetingAI:</strong> Whisper + Groq LLaMA speech pipeline (15+ formats, AES-256 JWT)
-                    </div>
-                </div>
-            </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="hero" aria-labelledby="name">
+      <div class="intro">
+        <span class="status">Open to opportunities</span>
+        <h1 id="name">Akagra<br>Gangwar<span>.</span></h1>
+        <p class="specialty">Machine Learning <span>&amp;</span> Software Development</p>
+        <p class="pitch">I build full-stack apps and computer vision systems. As a Machine Learning Intern at <a href="#experience">Yoga Flow</a>, I work on real-time posture feedback for 38 yoga poses.</p>
+        <div class="buttons">
+          <a class="button primary" href="#featured">View projects <svg class="icon i-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="button" href="#contact"><svg class="icon i-mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> Get in touch</a>
         </div>
-
-        <div class="scroll-indicator"><div class="scroll-line"></div><span>SCROLL</span></div>
+        <div class="personal">
+          <div class="social"><a href="https://github.com/Akagra12" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg class="icon i-github" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.25.78-.55v-2.14c-3.17.69-3.84-1.34-3.84-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.14.08 1.75 1.17 1.75 1.17 1.02 1.74 2.67 1.24 3.32.95.11-.74.4-1.24.73-1.53-2.53-.29-5.2-1.27-5.2-5.64 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .97-.31 3.14 1.17a10.8 10.8 0 0 1 5.73 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.03.73.8 1.18 1.82 1.18 3.07 0 4.39-2.67 5.35-5.21 5.63.41.35.77 1.04.77 2.11v3.16c0 .3.2.66.78.55A11.4 11.4 0 0 0 12 .9Z"/></svg></a>
+    <a href="https://www.linkedin.com/in/akagra-gangwar-0a6770281" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><svg class="icon i-linkedin" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.9a1.78 1.78 0 1 0 0 3.56 1.78 1.78 0 0 0 0-3.56ZM10 9v10h3.1v-5c0-1.45.35-2.36 1.8-2.36 1.32 0 1.55 1.04 1.55 2.42V19h3.1v-5.65c0-2.79-.64-4.65-3.58-4.65-1.44 0-2.46.8-2.94 1.58V9Z"/></svg></a>
+    <a href="https://leetcode.com/u/Akagra1/" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode"><svg class="icon i-leetcode" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="2.7" d="M15 2 5 12a4 4 0 0 0 0 5.6l3 3a4.4 4.4 0 0 0 6.1 0l2.1-2M8.4 8.6a4.3 4.3 0 0 1 6.1-.4l2.1 2.1M11.8 14.5H21"/></svg></a></div>
+          <span class="location"><svg class="icon i-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Greater Noida, India</span>
+        </div>
+      </div>
+      <figure class="art">
+        <span class="cross tl"></span><span class="cross tr"></span><span class="cross bl"></span><span class="cross br"></span>
+        <canvas id="sculpture" tabindex="0" aria-label="Interactive 3D trefoil. Drag or use the arrow keys to rotate."></canvas>
+        <figcaption>
+          <span><svg class="icon i-move" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-3-3 3 3-3 3M6 9l-3 3 3 3M12 3v18m-3-3 3 3 3-3M9 6l3-3 3 3"/></svg> Drag to rotate</span>
+          <button data-play="true" aria-label="Pause animation"><svg class="icon i-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="icon i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 4 12 8-12 8z"/></svg></button>
+          <button data-reset aria-label="Reset rotation" title="Reset rotation"><svg class="icon i-reset" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg></button>
+        </figcaption>
+      </figure>
     </section>
+    <section class="block wrap" id="experience">
+      <div class="section-heading"><h2><span class="number">01 /</span> Experience</h2></div>
 
-    <!-- Featured Projects (Highlighted Flagships) -->
-    <section class="section" id="featured">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Flagship Engineering</span>
-                <h2 class="section-title">Featured Projects</h2>
-            </div>
-            <div class="featured-grid">
-                <!-- Flagship 1: ScreenGuard AI -->
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner project-card-home">
-                        <span class="card-label">Computer Vision · ML Ensemble</span>
-                        <h3>ScreenGuard AI – Liveness Detection</h3>
-                        <p>Lightweight on-device CV pipeline &amp; Soft-Voting Ensemble detecting screen-recaptured spoof photos with 94.97% accuracy and &lt;5 ms inference.</p>
-                        <div class="card-tech"><span>Python</span><span>OpenCV</span><span>2D FFT</span><span>LBP</span><span>Scikit-learn</span></div>
-                    </div>
-                </div>
-
-                <!-- Flagship 2: AI Meeting Intelligence System -->
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner project-card-home">
-                        <span class="card-label">AI · Full-Stack Platform</span>
-                        <h3>AI Meeting Intelligence System</h3>
-                        <p>End-to-end speech-to-intelligence pipeline integrating Whisper with multi-model LLaMA inference, supporting 15+ customizable summary formats.</p>
-                        <div class="card-tech"><span>React.js</span><span>Node.js</span><span>Whisper</span><span>LLaMA</span><span>FFmpeg</span></div>
-                    </div>
-                </div>
-
-                <!-- Core 3: EduRide -->
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner project-card-home">
-                        <span class="card-label">MERN Stack · Real-Time</span>
-                        <h3>EduRide – Ride Booking Platform</h3>
-                        <p>Scalable ride-sharing platform with JWT authentication, role-based access control (RBAC), live status tracking, and dynamic fare estimation.</p>
-                        <div class="card-tech"><span>React</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Socket.IO</span></div>
-                    </div>
-                </div>
-
-                <!-- Core 4: Plant Disease Detection -->
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner project-card-home">
-                        <span class="card-label">Deep Learning · CNN</span>
-                        <h3>Plant Disease Detection</h3>
-                        <p>Deep learning CNN model built using TensorFlow to classify 38 plant diseases across 14 crop species, deployed on Streamlit Community Cloud.</p>
-                        <div class="card-tech"><span>Python</span><span>TensorFlow</span><span>CNN</span><span>Streamlit</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="view-all-link">
-                <a href="projects.html" class="btn-view-all">View All 8 Projects <span class="arrow">→</span></a>
-            </div>
+    <article class="role">
+      <div class="company">
+        <div class="emblem"><svg class="icon i-lotus" viewBox="0 0 24 24" aria-hidden="true"><g stroke-width="1.5"><path d="M12 18C6.5 13 7 8 12 3c5 5 5.5 10 0 15Zm0 1C5.5 19 2 15 1.7 8.8c2.2.2 4.4.9 6.3 2.3M12 19c6.5 0 10-4 10.3-10.2-2.2.2-4.4.9-6.3 2.3M5 20q7 3 14 0"/></g></svg></div>
+        <div>
+          <h3>Yoga Flow Private Limited</h3>
+          <p>Machine Learning Intern</p>
         </div>
+      </div>
+      <div class="period">
+        <span><time datetime="2026-10">Oct 2026</time> — Present</span>
+        <span>Remote</span>
+      </div>
+      <div class="responsibilities">
+        <ul class="bullets">
+          <li>Built a model that recognizes <strong>38 yoga poses</strong> (asanas) using joint angles measured in multi-angle videos.</li>
+          <li>Automated data collection and labeling with MediaPipe pose landmarks, reducing manual annotation work.</li>
+          <li>Developed real-time feedback that tells users how to adjust their posture based on joint angles.</li>
+          <li>Present weekly demos to the ML lead and review model performance, misclassified poses and next steps.</li>
+        </ul>
+        <ul class="tags"><li>Python</li><li>MediaPipe</li><li>Computer vision</li><li>Pose estimation</li><li>Feature engineering</li></ul>
+      </div>
+    </article>
     </section>
+    <section class="wrap block" id="featured">
+      <div class="section-heading"><h2><span class="number">02 /</span> Selected projects</h2><a class="text-link" href="projects.html">All 8 projects <svg class="icon i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+      <div class="project-grid">
 
-    <!-- About Summary -->
-    <section class="section" id="about-preview">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Engineering Focus</span>
-                <h2 class="section-title">About Me</h2>
-            </div>
-            <div class="about-home">
-                <div class="about-home-left">
-                    <span class="about-slash">/ BACKGROUND</span>
-                    <p class="about-intro">I'm Akagra — a Computer Science Engineering (AI &amp; ML) undergraduate at <strong>Bennett University</strong> (CGPA: 8.39/10), building at the intersection of full-stack backend systems and applied machine learning. I focus on scalable REST API design, algorithmic problem solving in Java, and efficient on-device AI pipelines.</p>
-                    <div class="about-quote-block">
-                        <p>"Where curiosity meets code."</p>
-                    </div>
-                    <div class="about-traits">
-                        <div class="trait">Deep focus on algorithmic problem solving (DSA, OOP, System Design).</div>
-                        <div class="trait">Practical experience developing RESTful APIs, JWT authentication, and RBAC.</div>
-                        <div class="trait">Hands-on experience building low-latency computer vision and ML pipelines.</div>
-                    </div>
-                    <a href="about.html" class="btn-view-all">View Full Profile <span class="arrow">→</span></a>
-                </div>
-            </div>
-        </div>
+        <article class="project" data-category="cv ml">
+          <img src="assets/screenguard.svg" alt="" width="600" height="310" loading="lazy">
+          <div class="project-text">
+            <p class="meta">Computer vision</p>
+            <h3><a href="projects.html#screenguard">ScreenGuard AI <svg class="icon i-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></h3>
+            <p>Detects photos taken of a screen. The model reached 94.97% validation accuracy and runs on a CPU.</p>
+          </div>
+        </article>
+        <article class="project" data-category="ml full">
+          <img src="assets/meetingai.svg" alt="" width="600" height="310" loading="lazy">
+          <div class="project-text">
+            <p class="meta">Applied AI · Full stack</p>
+            <h3><a href="projects.html#meetingai">MeetingAI <svg class="icon i-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></h3>
+            <p>Turns recordings into transcripts, action items and meeting notes in 15+ formats.</p>
+          </div>
+        </article>
+        <article class="project" data-category="full">
+          <img src="assets/eduride.svg" alt="" width="600" height="310" loading="lazy">
+          <div class="project-text">
+            <p class="meta">Full stack</p>
+            <h3><a href="projects.html#eduride">EduRide <svg class="icon i-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></h3>
+            <p>A campus ride-booking app with live ride status, driver locations and distance-based fares.</p>
+          </div>
+        </article>
+      </div>
     </section>
-
-    <!-- Education Journey -->
-    <section class="section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Academic Foundation</span>
-                <h2 class="section-title">Education</h2>
-            </div>
-            <div class="exp-grid">
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner exp-card">
-                        <span class="exp-type">UNDERGRADUATE</span>
-                        <h3>Bachelor of Technology</h3>
-                        <p class="exp-sub">Computer Science &amp; Engineering (AI &amp; ML)</p>
-                        <p class="exp-org">Bennett University, Greater Noida, UP</p>
-                        <p class="exp-detail">CGPA: 8.39 / 10.0 · 2023 – 2027 (Class of 2027)</p>
-                    </div>
-                </div>
-                <div class="card-3d" data-tilt>
-                    <div class="card-3d-inner exp-card">
-                        <span class="exp-type">SENIOR SECONDARY</span>
-                        <h3>12th Standard (PCM)</h3>
-                        <p class="exp-sub">Science Stream — 80%</p>
-                        <p class="exp-org">C.P. Vidya Niketan, Kaimganj, UP</p>
-                        <p class="exp-detail">2022 – 2023</p>
-                    </div>
-                </div>
-            </div>
+    <section class="wrap block" id="about-preview">
+      <div class="section-heading"><h2><span class="number">03 /</span> About me</h2><a class="text-link" href="about.html">Full profile <svg class="icon i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+      <div class="short-bio">
+        <img src="profile.jpg" width="156" height="156" alt="Akagra Gangwar" loading="lazy">
+        <div>
+          <p>I'm studying Computer Science and Engineering at Bennett University, specializing in AI and machine learning. I graduate in 2027.</p>
+          <p>My favorite projects start with a question about the real world. Can a camera spot a photo taken of another screen? Can joint angles tell someone how to adjust a yoga pose?</p>
         </div>
+        <div class="bio-links">
+          <a href="skills.html"><svg class="icon i-code" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg> Technical skills <svg class="icon i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="credentials.html"><svg class="icon i-award" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6.5"/><path d="m8 14-2 8 6-3 6 3-2-8m-6-5 1.5 1.5L14.5 7"/></svg> Credentials <svg class="icon i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
     </section>
-
-    <!-- Reach Out -->
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Let's Connect</span>
-                <h2 class="section-title contact-title">Reach Out</h2>
-            </div>
-            <div class="contact-bar">
-                <span class="contact-tag">STATUS</span>
-                <span class="contact-tag">Available for Internships &amp; Roles</span>
-            </div>
-            <div class="contact-links">
-                <a href="mailto:akagraace@gmail.com" class="contact-pill">
-                    <span class="pill-icon">✉️</span> akagraace@gmail.com
-                </a>
-                <a href="https://github.com/Akagra12" target="_blank" rel="noopener noreferrer" class="contact-pill">
-                    <span class="pill-icon">🐙</span> GitHub
-                </a>
-                <a href="https://linkedin.com/in/akagra-gangwar-0a6770281" target="_blank" rel="noopener noreferrer" class="contact-pill">
-                    <span class="pill-icon">💼</span> LinkedIn
-                </a>
-                <a href="https://leetcode.com/u/Akagra1/" target="_blank" rel="noopener noreferrer" class="contact-pill">
-                    <span class="pill-icon">💡</span> LeetCode
-                </a>
-            </div>
-        </div>
+    <section class="block wrap contact" id="contact">
+      <div>
+        <h2>Get in touch<span>.</span></h2>
+        <p>I'm open to internships and graduate roles in machine learning, backend engineering and full-stack development.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="text-link" href="mailto:akagraace@gmail.com">akagraace@gmail.com <svg class="icon i-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+        <button class="icon-button" data-copy="akagraace@gmail.com" title="Copy email address" aria-label="Copy email address"><svg class="icon i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg><svg class="icon i-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></button>
+        <span class="copy-status" role="status"></span>
+      </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <p>© 2026 <strong>AKAGRA GANGWAR</strong></p>
-            <div class="footer-links">
-                <a href="https://github.com/Akagra12" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://linkedin.com/in/akagra-gangwar-0a6770281" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://leetcode.com/u/Akagra1/" target="_blank" rel="noopener noreferrer">LeetCode</a>
-                <a href="mailto:akagraace@gmail.com">Email</a>
-            </div>
-        </div>
-    </footer>
-    <script src="script.js"></script>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Akagra Gangwar</span>
+    <div class="social"><a href="https://github.com/Akagra12" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg class="icon i-github" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.25.78-.55v-2.14c-3.17.69-3.84-1.34-3.84-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.14.08 1.75 1.17 1.75 1.17 1.02 1.74 2.67 1.24 3.32.95.11-.74.4-1.24.73-1.53-2.53-.29-5.2-1.27-5.2-5.64 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .97-.31 3.14 1.17a10.8 10.8 0 0 1 5.73 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.03.73.8 1.18 1.82 1.18 3.07 0 4.39-2.67 5.35-5.21 5.63.41.35.77 1.04.77 2.11v3.16c0 .3.2.66.78.55A11.4 11.4 0 0 0 12 .9Z"/></svg></a>
+  <a href="https://www.linkedin.com/in/akagra-gangwar-0a6770281" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><svg class="icon i-linkedin" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.9a1.78 1.78 0 1 0 0 3.56 1.78 1.78 0 0 0 0-3.56ZM10 9v10h3.1v-5c0-1.45.35-2.36 1.8-2.36 1.32 0 1.55 1.04 1.55 2.42V19h3.1v-5.65c0-2.79-.64-4.65-3.58-4.65-1.44 0-2.46.8-2.94 1.58V9Z"/></svg></a>
+  <a href="https://leetcode.com/u/Akagra1/" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode"><svg class="icon i-leetcode" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="2.7" d="M15 2 5 12a4 4 0 0 0 0 5.6l3 3a4.4 4.4 0 0 0 6.1 0l2.1-2M8.4 8.6a4.3 4.3 0 0 1 6.1-.4l2.1 2.1M11.8 14.5H21"/></svg></a></div>
+    <a href="#top">Back to top <svg class="icon i-up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
 </html>

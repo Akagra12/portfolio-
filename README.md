@@ -1,55 +1,32 @@
-# Engineering Portfolio — Akagra Gangwar
+# Akagra Gangwar
 
-Modern, recruiter-optimized personal developer portfolio deployed at [akagra.dev](https://portfolio-akagra12s-projects.vercel.app/?utm_source=chatgpt.com).
+[View the public portfolio](https://portfolio-sable-five-eto92wklxf.vercel.app/) · [Download the résumé](https://portfolio-sable-five-eto92wklxf.vercel.app/resume.pdf)
 
-Built for technical recruitment targeting **Software Development Engineer (SDE) Intern**, **Backend Developer Intern**, and **Graduate Engineer Trainee** roles.
+I’m a machine learning intern at Yoga Flow Private Limited and a computer science student at Bennett University. This portfolio covers my work on yoga pose recognition, computer vision, speech processing and full-stack applications.
 
----
+## Run locally
 
-## 🏛️ Architecture & Technologies
+The site uses static HTML, CSS and JavaScript. There is no build step. Open `index.html` directly or run a local server from the repository root.
 
-- **Frontend Core:** Semantic HTML5, Vanilla JavaScript (ES6+), Modern CSS3 (CSS Variables, Flexbox, CSS Grid).
-- **Styling Architecture:** Custom dark futuristic design system with purple and cyan accents, inspired by modern terminal interfaces.
-- **Visuals & Interactivity:** 2D interactive particle canvas, 3D rotating mathematical wireframe globe, 3D card tilt physics, accessible project modals, and keyboard focus trap.
-- **Zero Heavy Framework Overheads:** Pure native web technologies without React/Next.js bundle bloat, ensuring sub-second first-contentful paint (FCP) and 100% lighthouse performance.
-
----
-
-## 📁 Repository Structure
-
-```
-├── index.html          # Hero section, flagship showcase, telemetry stats & background
-├── projects.html       # Engineering catalog (8 projects), category filters, detail modals & journey
-├── skills.html         # Technical capabilities (Languages, Frontend, Backend, Core CS, AI/ML, SWE, Tools)
-├── credentials.html    # 10 verified certifications & hackathon achievements
-├── about.html          # Professional biography, academic background & online profiles
-├── resume.pdf          # Verified ATS-optimized PDF resume
-├── style.css           # Global typography, colors, navigation, buttons, and hero layout
-├── pages.css           # Page-specific styling for projects, skills, credentials, and about
-├── script.js           # Interactive logic (particles, typewriter, filters, modals, globe, focus trap)
-└── vercel.json         # Vercel deployment configuration, security headers, and MIME mappings
+```sh
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
----
+Visit [localhost](http://127.0.0.1:8000/).
 
-## 🚀 Deployment (Vercel)
+## Update the site
 
-This project is pre-configured for automated zero-configuration deployment via Vercel:
+- `index.html` contains the introduction, experience, selected projects and contact information.
+- `projects.html` contains eight projects and their case studies. A project has a shareable URL such as [ScreenGuard AI](https://portfolio-sable-five-eto92wklxf.vercel.app/projects#screenguard).
+- `skills.html`, `credentials.html` and `about.html` cover technologies, certifications, coding events, education and profiles.
+- `style.css` and `pages.css` control the layout and light and dark themes.
+- `script.js` provides navigation, theme selection, filtering, project dialogs and email copying.
+- `sculpture.js` draws an interactive 3D trefoil with WebGL and a Canvas fallback. Drag or use arrow keys to rotate it. The animation pauses offscreen and starts paused with reduced motion enabled.
+- `assets/` contains the project illustrations, monogram and locally hosted Geist font with its license.
+- `resume.pdf` is the file linked from every page. Replace it with the latest public copy when updating the résumé.
 
-1. Push changes to your GitHub repository:
-   ```bash
-   git add .
-   git commit -m "feat: add neural networks, ML regression & hackathon credentials"
-   git push origin main
-   ```
-2. Vercel automatically detects static HTML/CSS/JS and deploys to production with automatic SSL and global edge CDN caching.
+Vercel serves the static files from the repository root. The clean routes and response headers are configured in `vercel.json`.
 
----
+## Contact
 
-## 📬 Contact & Links
-
-- **Website:** [akagra.dev](https://portfolio-akagra12s-projects.vercel.app/?utm_source=chatgpt.com)
-- **LinkedIn:** [linkedin.com/in/akagra-gangwar-0a6770281](https://linkedin.com/in/akagra-gangwar-0a6770281)
-- **GitHub:** [github.com/Akagra12](https://github.com/Akagra12)
-- **LeetCode:** [leetcode.com/u/Akagra1/](https://leetcode.com/u/Akagra1/)
-- **Email:** [akagraace@gmail.com](mailto:akagraace@gmail.com)
+[Email](mailto:akagraace@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akagra-gangwar-0a6770281) · [GitHub](https://github.com/Akagra12) · [LeetCode](https://leetcode.com/u/Akagra1/)

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".45" cy=".2" r=".96"><stop stop-color="#ee8a5f"/><stop offset="1" stop-color="#8d2967"/></radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path stroke="#fff" stroke-opacity=".12" d="M26 0H0V26"/></pattern>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#fff" opacity=".24"/></pattern>
+
+  </defs>
+  <path fill="url(#bg)" d="M0 0H600V310H0z"/>
+  <rect width="600" height="310" fill="url(#dots)"/><g transform="translate(155,155) rotate(-8)" stroke="#ffe8cd" stroke-width="5" stroke-linecap="round"><circle r="59" fill="#fff" fill-opacity=".13"/><path d="M-20-19v9M20-19v9M-23 19q23 0 46 0"/></g><g transform="translate(300,155) rotate(1)" stroke="#ffe8cd" stroke-width="5" stroke-linecap="round"><circle r="59" fill="#fff" fill-opacity=".13"/><path d="M-20-19v9M20-19v9M-23 19q23 32 46 0"/></g><g transform="translate(445,155) rotate(10)" stroke="#ffe8cd" stroke-width="5" stroke-linecap="round"><circle r="59" fill="#fff" fill-opacity=".13"/><path d="M-20-19v9M20-19v9M-23 19q23 -23 46 0"/></g>
+</svg>
